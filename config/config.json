@@ -1,0 +1,22 @@
+{
+  "data_file": "data/raw/creditcard.csv",
+  "numeric_imputation": "median",
+  "categorical_imputation": "most_frequent",
+  "knn_neighbors": 5,
+  "outlier_method": "iqr",
+  "outlier_treatment": "cap",
+  "zscore_threshold": 3,
+  "iqr_multiplier": 1.5,
+  "encoding_strategy": "auto",
+  "cardinality_threshold": 10,
+  "low_cardinality_encoding": "onehot",
+  "high_cardinality_encoding": "target",
+  "target_column": "Class",
+  "encoding_method": "onehot",
+  "memory_optimization": true,
+  "optimize_memory": true,
+  "convert_object_to_category": true,
+  "category_conversion_threshold": 0.5,
+  "pipeline_save_path": "models/preprocessing_pipeline.pkl",
+  "reports_dir": "reports"
+}
