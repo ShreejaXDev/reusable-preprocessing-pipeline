@@ -85,21 +85,8 @@ Example for a new dataset:
 - High-cardinality categorical columns: target encoding is used when target_column is provided; otherwise it falls back to one-hot.
 - Large datasets: memory optimizer reduces numeric precision and can convert low-cardinality object columns to category.
 
-## Example Outputs
 
-reports/ folder output and plot previews:
 
-![Missing Values Before](reports/missing_values_before.png)
-![Missing Values After](reports/missing_values_after.png)
-![Outliers Before](reports/outliers_before.png)
-![Outliers After](reports/outliers_after.png)
-![Memory Comparison](reports/memory_comparison.png)
-![Column Distribution](reports/column_distribution.png)
-![Cardinality Report](reports/cardinality_report.png)
-
-Terminal output log:
-
-- reports/pipeline_output.txt
 
 ## Future Improvements
 
